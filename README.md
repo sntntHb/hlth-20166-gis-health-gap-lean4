@@ -1,6 +1,6 @@
 # HLTH-20166: Formal Spatial Accessibility & GIS Health-Gap Theory (Lean 4)
 
-[![Verify Lean 4](https://github.com/sntntHb/hlth-20166-gis-health-gap-lean4/actions/workflows/verify-lean4.yml/badge.svg)](https://github.com/sntntHb/hlth-20166-gis-health-gap-lean4/actions/workflows/verify-lean4.yml)
+[![Verify Lean 4](https://github.com/sntntHb/hlth-20166-gis-health-gap-lean4/actions/workflows/verify-lean4.yml/badge.svg)](https://github.com/sntntHb/hlth-20166-gis-health-gap-lean4/actions/workflows/verify-lean4.yml) [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25473229.svg)](https://doi.org/10.5281/zenodo.25473229)
 
 Machine-checked, standalone **Lean 4** (`leanprover/lean4:v4.36.0`, zero external dependencies, `Init`-only) formalization addressing **HLTH-20166** (Kenan Sualp, Asli Cennet Yalim, and Denise Gammonley, *"From Hull-House Maps and Papers to Geographic Information System (GIS) Applications: A Systematic Review for Utilization of GIS in a Social Work Grand Challenge of Closing the Health Gap"*, *Health & Social Work*, Vol. 50, Issue 1, pp. 7–17, 2025; online Dec 2024, `doi:10.1093/hsw/hlae040`).
 
@@ -16,3 +16,7 @@ Machine-checked, standalone **Lean 4** (`leanprover/lean4:v4.36.0`, zero externa
 lean -o GISHealthGapResolution.olean GISHealthGapResolution.lean
 python3 verify_all.py
 ```
+
+## Citation & Permanent Archive
+- **Zenodo Version DOI (`v1.0.0`):** [`10.5281/zenodo.25473229`](https://doi.org/10.5281/zenodo.25473229)
+- **Zenodo Concept DOI (all versions):** [`10.5281/zenodo.25473228`](https://doi.org/10.5281/zenodo.25473228)

@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+title: "Pure Lean 4 Formal Resolution of HLTH-20166: Two-Step Floating Catchment Area Conservation, MAUP Variance Masking, and GIS Health-Gap Siting Optimality"
+message: "If you use this Lean 4 formalization or verification suite, please cite it as below."
+type: software
+authors:
+  - alias: sntntHb
+    name: sntntHb
+repository-code: "https://github.com/sntntHb/hlth-20166-gis-health-gap-lean4"
+license: MIT
+version: "1.0.0"
+date-released: "2026-12-21"
+keywords:
+  - lean4
+  - formal-verification
+  - gis
+  - spatial-epidemiology
+  - health-equity
+  - social-work
+  - hlth-20166

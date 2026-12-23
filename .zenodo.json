@@ -1,0 +1,27 @@
+{
+  "title": "Lean 4 Mathematical Model Formalization for HLTH-20166: HLTH-20166: Formal Spatial Accessibility & GIS Health-Gap Theory (Lean 4)",
+  "description": "<p>This repository provides a machine-checked Lean 4 mathematical model formalization motivated by <strong>HLTH-20166</strong> (Kenan Sualp, Asli Cennet Yalim, and Denise Gammonley, <em>From Hull-House Maps and Papers to Geographic Information System (GIS) Applications: A Systematic Review for Utilization of GIS in a Social Work Grand Challenge of Closing the Health Gap</em>, <em>Health &amp; Social Work</em>, Vol. 50, Issue 1, pp. 7–17, 2025; online Dec 2024, DOI: 10.1093/hsw/hlae040). It formalizes idealized mathematical structures related to <strong>HLTH-20166: Formal Spatial Accessibility &amp; GIS Health-Gap Theory (Lean 4)</strong>; it is a theoretical formalization and does not claim to resolve empirical, clinical, or policy open questions of the source literature.</p><p>Over an arbitrary ordered field <code>K</code>, 9 main theorems are proved (plus 1 additional theorems): (1) <code>finSumAux_zero</code> (finSumAux zero) establishes <code>∀ (k : Nat) (hk : k ≤ m), finSumAux (fun _ : Fin m =&gt; (0 : K)) k hk = 0 | 0, _ =&gt; rfl | k + 1, hk =&gt; by simp only [finSumAux] rw [finSumAux_zero k (Nat.le_of_succ_le hk), add_zero']</code>; (2) <code>finSum_zero</code> (finSum zero) establishes <code>finSum (fun _ : Fin m =&gt; (0 : K)) = 0</code>; (3) <code>finSumAux_comm</code> (finSumAux comm) establishes <code>∀ (k : Nat) (hk : k ≤ n), finSumAux (fun i =&gt; finSum (fun j =&gt; f i j)) k hk = finSum (fun j =&gt; finSumAux (fun i =&gt; f i j) k hk) | 0, _ =&gt; finSum_zero.symm | k + 1, hk =&gt; by simp only [finSumAux] rw [finSumAux_comm f k (Nat.le_of_succ_le hk), ← finSum_add]</code>; (4) <code>finSum_comm</code> (finSum comm) establishes <code>finSum (fun i =&gt; finSum (fun j =&gt; f i j)) = finSum (fun j =&gt; finSum (fun i =&gt; f i j))</code>; (5) <code>two_step_fca_supply_conservation</code> (two step fca supply conservation) establishes <code>finSum (fun i =&gt; P i · twoStepFCA P S w i) = finSum S</code>; (6) <code>maup_aggregation_variance_masking</code> (maup aggregation variance masking) establishes <code>let xbar</code>; (7) <code>maup_hotspot_masking_iff</code> (maup hotspot masking iff) establishes <code>(P1 · x1 + P2 · x2) / (P1 + P2) ≤ tau ↔ P1 · (x1 − tau) ≤ P2 · (tau − x2)</code>; (8) <code>distance_decay_health_desert_penalty</code> (distance decay health desert penalty) establishes <code>decayWeight b d1 − decayWeight b d2 = (b · (d2 − d1)) / ((1 + b · d1) · (1 + b · d2)) ∧ decayWeight b d2 &lt; decayWeight b d1</code>. A concrete exact-rational witness <code>gis_2sfca_maup_witness</code> over <code>RatQ</code> verifies <code>P1 = 100, P2 = 300, x1 = 9/10, x2 = 1/10, tau = 1/2, xbar = (P1·x1 + P2·x2) / (P1 + P2)</code> satisfying <code>tau &lt; x1 ∧ xbar ≤ tau ∧ P1·((x1 − xbar)·(x1 − xbar)) + P2·((x2 − xbar)·(x2 − xbar)) = 48</code>.</p><p>All proofs are machine-checked in <code>GISHealthGapResolution.lean</code> (1,327 lines) using standalone, zero-import (<code>Init</code>-only) Lean 4 (<code>v4.36.0</code>) with zero <code>sorry</code>/<code>admit</code>/custom axioms (standard axioms <code>[propext, Classical.choice, Quot.sound]</code> only), cross-checked by an independent exact-rational Python verification suite (<code>verify_all.py</code>) and GitHub Actions CI. Source repository: https://github.com/sntntHb/hlth-20166-gis-health-gap-lean4.</p>",
+  "upload_type": "software",
+  "license": "MIT",
+  "keywords": [
+    "Lean 4",
+    "formal verification",
+    "public health",
+    "hlth",
+    "gis",
+    "health",
+    "gap"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.1093/hsw/hlae040",
+      "relation": "references",
+      "scheme": "doi"
+    }
+  ],
+  "creators": [
+    {
+      "name": "Takeyama, Keito"
+    }
+  ]
+}
